@@ -1,0 +1,24 @@
+E:/digital_electronics/FIFO/tb_fifo.sv {2 {vlog -work work -sv -stats=none E:/digital_electronics/FIFO/tb_fifo.sv
+Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+-- Compiling module tb_fifo
+** Warning: E:/digital_electronics/FIFO/tb_fifo.sv(119): (vlog-2727) One of implicit coverpoints at line '119' is a duplicate of the explicitly declared coverpoint '#coverpoint__0#' at line '112'. The coverage score may be skewed as a result.
+** Warning: E:/digital_electronics/FIFO/tb_fifo.sv(119): (vlog-2727) One of implicit coverpoints at line '119' is a duplicate of the explicitly declared coverpoint '#coverpoint__1#' at line '113'. The coverage score may be skewed as a result.
+
+Top level modules:
+	tb_fifo
+
+} {} {}} E:/digital_electronics/FIFO/fifo_if.sv {1 {vlog -work work -sv -stats=none E:/digital_electronics/FIFO/fifo_if.sv
+Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+-- Compiling interface fifo_if
+
+Top level modules:
+	--none--
+
+} {} {}} E:/digital_electronics/FIFO/fifo.sv {1 {vlog -work work -sv -stats=none E:/digital_electronics/FIFO/fifo.sv
+Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+-- Compiling module fifo
+
+Top level modules:
+	fifo
+
+} {} {}}
